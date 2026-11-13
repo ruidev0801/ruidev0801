@@ -2,7 +2,7 @@
 
 # Rui Jin
 
-**Senior AI/ML Engineer** · LLM Evaluation & RLHF · Computer Vision · On-Device ML
+**Senior AI/ML Engineer** · LLM Evaluation & RLHF · Harness Engineering · Computer Vision · On-Device ML
 
 I train and evaluate large language models, and I test evaluation methods in the open.<br>
 Before that, 7 years of ML and full-stack software, including on-device body tracking at Nex.
@@ -28,7 +28,7 @@ Surigao del Norte, Philippines · **Open to AI/ML Software Engineer roles**
 - Flag hallucinations and factual errors, and rewrite weak answers into correct reference responses.
 - Review generated code for correctness and readability.
 
-On [my portfolio][portfolio] you can try a **live pose-tracking demo with a rep counter** that runs in your browser, or **chat with my AI assistant** about my work. It answers only from the site.
+On [my portfolio][portfolio] you can try a **live pose-tracking demo with a rep counter** that runs in your browser, or **[chat with my AI assistant][chat]** about my work. It runs in a harness I built: it answers only from the site, follows guardrails, and rate-limits each visitor.
 
 ## By the numbers
 
@@ -44,14 +44,15 @@ On [my portfolio][portfolio] you can try a **live pose-tracking demo with a rep 
 | Project | Result | Built with |
 | :--- | :--- | :--- |
 | **[On-Device Rep Counter][rep]**<br><sub>[Try it live][demo]</sub> | A small model trained from scratch reads MediaPipe body landmarks and counts exercise reps in the browser on INT8 weights. **62%** of RepCount-A test videos within one rep, vs. 56% for the best published pose-based method. 106 KB model, 0.35 ms per frame | PyTorch, MediaPipe, ONNX, INT8 quantization, TypeScript |
-| **[Small LLM Judges vs. Human Rubric Grades][judge]** | Can a small open model on a 4 GB GPU grade answers like a person? On 320 human-scored BiGGen-Bench answers, Qwen3.5 4B (4-bit) reached **r = 0.57**, matching GPT-4 (0.56). A cross-validated calibration brought it within one point on 86% of answers | Python, llama.cpp, LLM-as-a-judge |
+| **[Small LLM Judges vs. Human Rubric Grades][judge]** | Can a small open model on a 4 GB GPU grade answers like a person? On 320 human-scored BiGGen-Bench answers, Qwen3.5 4B (4-bit) reached **r = 0.57**, matching GPT-4 (0.56). A cross-validated calibration brought it within one point on 86% of answers | Python, llama.cpp, LLM-as-a-judge, evaluation harness |
+| **[Chat with Rui: an AI Assistant in a Harness][chat]**<br><sub>[Try it live][chat]</sub> | The assistant on my portfolio, built as an agent harness around open models. It answers only from the portfolio and my latest Medium articles, follows guardrails (stays on topic, never commits on my behalf, ignores prompt injection), rate-limits each visitor, and falls back to a second model when the first is busy | Harness engineering, guardrails, Next.js, TypeScript, Groq, gpt-oss |
 | **[EmbeddingGemma 2 Code Search Benchmark][gemma]** | Google's EmbeddingGemma 2 vs. the first EmbeddingGemma at 768, 512, 256, and 128 dimensions. At 256 dimensions it matched the original at 768 (**90.2 vs. 90.1** NDCG@10) with a third of the storage, and led by 4.7 points on CosQA | Python, PyTorch, sentence-transformers |
 
 ## Experience
 
 ### AI Training & Evaluation Specialist · [Outlier](https://outlier.ai) & [AfterQuery](https://www.afterquery.com)
 
-*Mar 2025 – Present* · LLM evaluation, prompt engineering, RLHF, code review
+*Mar 2025 – Present* · LLM evaluation, RLHF, adversarial prompting, prompt engineering, code review
 
 ### AI/ML Engineer · [Nex](https://www.nex.inc)
 
@@ -81,12 +82,13 @@ Real-time body tracking behind Nex's motion-controlled games, where players cont
 
 ## Writing
 
-- **[Anthropic Asked Its Own Staff How Fast AI Is Moving. Their Answers Look Nothing Like the Public's.][w-anthropic]** · *Oct 2026*
-- **[Google Is Paying Publishers for AI Content. Meta Rewrote Its Terms Instead.][w-google]** · *Oct 2026*
-- **[Microsoft-Decision-1 Makes Decisions Almost Free. Someone Still Has to Check Them.][w-msft]** · *Oct 2026*
-- **[EmbeddingGemma 2 at 256 Dimensions Matches the Original at 768][w-gemma]** · *Oct 2026*
+A new article most weekends, on AI models, chips, and research. The latest:
 
-More on [Medium][medium]. What I'm reading lately, from daily.dev:
+- **[OpenAI's Jalapeño Chip Bets That AI Can Handle the Hardest Part of Its Own Hardware][w-jalapeno]** · *Oct 2026*
+- **[1,008 Mathematicians Just Promised to Keep AI Out of Their Work. Here's What They Actually Signed.][w-ahm]** · *Oct 2026*
+- **[Anthropic Asked Its Own Staff How Fast AI Is Moving. Their Answers Look Nothing Like the Public's.][w-anthropic]** · *Oct 2026*
+
+All articles on [Medium][medium]. What I'm reading lately, from daily.dev:
 
 <a href="https://daily.dev/ruijin"><img src="https://api.daily.dev/devcards/v2/8Vv3LBPKdik1Is1F8MAke.png?type=wide&r=7e5" width="652" alt="Rui Jin's Dev Card"/></a>
 
@@ -96,7 +98,7 @@ More on [Medium][medium]. What I'm reading lately, from daily.dev:
 | :--- | :--- |
 | **Languages** | ![Python][b-python] ![TypeScript][b-typescript] ![JavaScript][b-javascript] ![Java][b-java] ![C#][b-csharp] ![SQL][b-sql] |
 | **ML & computer vision** | ![PyTorch][b-pytorch] ![TensorFlow][b-tensorflow] ![scikit-learn][b-sklearn] ![OpenCV][b-opencv] ![YOLO][b-yolo] ![ONNX][b-onnx] |
-| **LLMs** | ![LLM evaluation][b-llmeval] ![RLHF][b-rlhf] ![Prompt engineering][b-prompt] |
+| **LLMs & agents** | ![LLM evaluation][b-llmeval] ![RLHF][b-rlhf] ![Evaluation harnesses][b-evalharness] ![Agent harnesses][b-agentharness] ![Guardrails][b-guardrails] ![Prompt engineering][b-prompt] |
 | **Web** | ![React][b-react] ![Next.js][b-nextjs] ![Node.js][b-nodejs] ![Flask][b-flask] ![Tailwind CSS][b-tailwind] |
 | **Cloud & DevOps** | ![AWS][b-aws] ![Google Cloud][b-gcp] ![Docker][b-docker] ![Kubernetes][b-kubernetes] ![Git][b-git] |
 
@@ -118,16 +120,16 @@ I'm open to AI/ML Software Engineer roles. Email is the quickest way to reach me
 <!-- Links. If your portfolio address changes, update the first three lines. -->
 [portfolio]: https://ruijin2026.vercel.app
 [demo]: https://ruijin2026.vercel.app/#demo
+[chat]: https://ruijin2026.vercel.app/#chat
 [resume]: https://ruijin2026.vercel.app/Rui_Jin_Resume.pdf
 [medium]: https://ruijin9981.medium.com
 [x]: https://x.com/invictusDev0
 [rep]: https://github.com/devstar9981/pose-rep-counter
 [judge]: https://github.com/devstar9981/llm-judge-agreement
 [gemma]: https://github.com/devstar9981/embeddinggemma2-benchmark
-[w-anthropic]: https://medium.com/@ruijin.developer/anthropic-asked-its-own-staff-how-fast-ai-is-moving-their-answers-look-nothing-like-the-publics-d93d6e264c20
-[w-google]: https://medium.com/@ruijin.developer/google-is-paying-publishers-for-ai-content-meta-rewrote-its-terms-instead-6dfe18f7578d
-[w-msft]: https://medium.com/@ruijin.developer/microsoft-decision-1-makes-decisions-almost-free-someone-still-has-to-check-them-63bcc8a53e08
-[w-gemma]: https://medium.com/@ruijin.developer/embeddinggemma-2-my-take-on-googles-new-multimodal-embedding-model-e2c14f848970
+[w-jalapeno]: https://ruijin9981.medium.com/openais-jalape%C3%B1o-chip-bets-that-ai-can-handle-the-hardest-part-of-its-own-hardware-98678983bb17
+[w-ahm]: https://ruijin9981.medium.com/1-008-mathematicians-just-promised-to-keep-ai-out-of-their-work-heres-what-they-actually-signed-b330aa5e6a2b
+[w-anthropic]: https://ruijin9981.medium.com/anthropic-asked-its-own-staff-how-fast-ai-is-moving-their-answers-look-nothing-like-the-publics-d93d6e264c20
 
 <!-- Badges. Simple Icons has no AWS or C# logo, so those are text only. -->
 [b-portfolio]: https://img.shields.io/badge/Portfolio-262626?style=for-the-badge&logo=vercel&logoColor=white
@@ -150,6 +152,9 @@ I'm open to AI/ML Software Engineer roles. Email is the quickest way to reach me
 [b-llmeval]: https://img.shields.io/badge/LLM%20evaluation-262626?style=flat-square
 [b-rlhf]: https://img.shields.io/badge/RLHF-262626?style=flat-square
 [b-prompt]: https://img.shields.io/badge/Prompt%20engineering-262626?style=flat-square
+[b-evalharness]: https://img.shields.io/badge/Evaluation%20harnesses-262626?style=flat-square
+[b-agentharness]: https://img.shields.io/badge/Agent%20harnesses-262626?style=flat-square
+[b-guardrails]: https://img.shields.io/badge/Guardrails-262626?style=flat-square
 [b-react]: https://img.shields.io/badge/React-262626?style=flat-square&logo=react&logoColor=white
 [b-nextjs]: https://img.shields.io/badge/Next.js-262626?style=flat-square&logo=nextdotjs&logoColor=white
 [b-nodejs]: https://img.shields.io/badge/Node.js-262626?style=flat-square&logo=nodedotjs&logoColor=white
